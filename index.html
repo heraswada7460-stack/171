@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nạp Tiền 8XBET Trên Máy Tính - Hướng Dẫn Cho Hội Viên</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(34, 197, 94, 0.16), transparent 30%),
+                radial-gradient(circle at top right, rgba(59, 130, 246, 0.14), transparent 28%),
+                linear-gradient(180deg, #06131f 0%, #10203a 48%, #0f172a 100%);
+            color: #eef7ff;
+            line-height: 1.75;
+        }
+
+        .wrap {
+            width: min(1180px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(6, 19, 31, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 0;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .brand strong {
+            display: block;
+            font-size: 18px;
+            line-height: 1.1;
+            color: #fff;
+        }
+
+        .brand span {
+            display: block;
+            font-size: 12px;
+            color: #bbf7d0;
+        }
+
+        .menu {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: #dbefff;
+            max-width: 100%;
+        }
+
+        .menu span {
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            white-space: nowrap;
+        }
+
+        .hero {
+            padding: 28px 0 18px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .hero-main,
+        .hero-side,
+        .card,
+        .note {
+            min-width: 0;
+            background: rgba(16, 32, 58, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+        }
+
+        .hero-main {
+            padding: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-main:before {
+            content: "";
+            position: absolute;
+            right: -80px;
+            bottom: -80px;
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(34, 197, 94, 0.16), transparent 68%);
+            pointer-events: none;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(59, 130, 246, 0.16);
+            color: #d7e7ff;
+            border: 1px solid rgba(59, 130, 246, 0.24);
+            font-size: 13px;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            margin: 0 0 14px;
+            font-size: clamp(30px, 5vw, 56px);
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            position: relative;
+            z-index: 1;
+            color: #ffffff;
+            word-break: break-word;
+        }
+
+        .hero-copy {
+            margin: 0;
+            max-width: 100%;
+            font-size: 18px;
+            color: #e6f3ff;
+            position: relative;
+            z-index: 1;
+            word-break: break-word;
+        }
+
+        .hero-side {
+            padding: 24px;
+            display: grid;
+            align-content: center;
+            gap: 14px;
+            background: linear-gradient(180deg, rgba(17, 28, 49, 0.98), rgba(6, 19, 31, 0.98));
+        }
+
+        .hero-side h3 {
+            margin: 0;
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .hero-side p {
+            margin: 0;
+            color: #dbefff;
+        }
+
+        .hero-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .hero-item {
+            padding: 13px 14px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #f8fbff;
+            word-break: break-word;
+        }
+
+        section {
+            padding: 16px 0;
+        }
+
+        .card,
+        .note {
+            padding: 24px;
+        }
+
+        .block {
+            min-width: 0;
+            background: rgba(16, 32, 58, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+            padding: 24px;
+        }
+
+        .feature {
+            border-top: 4px solid #22c55e;
+        }
+
+        .note {
+            background: linear-gradient(180deg, rgba(6, 19, 31, 0.96), rgba(15, 23, 42, 0.96));
+            border: 1px solid rgba(34, 197, 94, 0.18);
+        }
+
+        h2 {
+            margin: 0 0 14px;
+            font-size: 28px;
+            line-height: 1.2;
+            color: #fff;
+            word-break: break-word;
+        }
+
+        h3 {
+            margin: 0 0 10px;
+            font-size: 20px;
+            color: #fff;
+            word-break: break-word;
+        }
+
+        p {
+            margin: 0 0 14px;
+            word-break: break-word;
+        }
+
+        .intro {
+            font-size: 18px;
+            color: #e6f3ff;
+        }
+
+        .kicker {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #86efac;
+            font-size: 13px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 18px;
+            color: #eef7ff;
+        }
+
+        li {
+            margin-bottom: 10px;
+            word-break: break-word;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+            overflow: hidden;
+            border-radius: 16px;
+        }
+
+        th,
+        td {
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: rgba(34, 197, 94, 0.16);
+            color: #fff;
+        }
+
+        footer {
+            margin-top: 18px;
+            background: #06131f;
+            color: #bbf7d0;
+            text-align: center;
+            padding: 22px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        @media (max-width: 980px) {
+            .wrap {
+                width: min(1180px, calc(100% - 24px));
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-main,
+            .hero-side,
+            .card,
+            .note,
+            .block {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="nav">
+                <div class="brand">
+                    <div>
+                     <a href="https://8xbetzl.com/"><img
+                                src="https://8xbetzl.com/wp-content/uploads/2026/06/Image-7-8.svg"
+                                style="width: 150px; max-width: 100%; height: auto;"></a>
+                    </div>
+                </div>
+                <div class="menu">
+                    <span>Tổng Quan</span>
+                    <span>Quy Trình</span>
+                    <span>Lưu Ý</span>
+                    <span>FAQ</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-grid">
+                    <div class="hero-main">
+                        <div class="hero-badge">Nạp Tiền</div>
+                        <h1>Nạp Tiền 8XBET Trên Máy Tính - Hướng Dẫn Cho Hội Viên</h1>
+                        <p class="hero-copy">Nạp Tiền 8XBET Trên Máy Tính là bước quan trọng để hội viên bắt đầu trải
+                            nghiệm đầy đủ dịch vụ. Bạn có thể nạp theo hướng dẫn từng bước để đảm bảo an toàn. Bài viết
+                            này giải thích lý do nên nạp đúng cách và cung cấp lưu ý quan trọng.</p>
+                    </div>
+                    <aside class="hero-side">
+                        <h3>Những điểm cần xem xét</h3>
+                        <p>Bố cục đồng nhất giúp nội dung tập trung vào quy trình nạp tiền, lưu ý an toàn và các câu hỏi
+                            thường gặp.</p>
+                        <div class="hero-list">
+                            <div class="hero-item">Đăng nhập tài khoản và truy cập mục nạp tiền.</div>
+                            <div class="hero-item">Chọn phương thức thanh toán phù hợp.</div>
+                            <div class="hero-item">Xác nhận giao dịch và theo dõi số dư.</div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block">
+                    <span class="kicker">Quy Trình</span>
+                    <h2>Hướng dẫn từng bước Nạp Tiền 8XBET Trên Máy Tính</h2>
+                    <p class="intro">Việc Nạp Tiền 8XBET Trên Máy Tính là bước đầu tiên để hội viên trải nghiệm đầy đủ
+                        dịch vụ tại nền tảng. Hướng dẫn dưới đây sẽ giúp bạn thực hiện từng bước một cách an toàn, nhanh
+                        chóng và chính xác.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Bước 1</span>
+                    <h3>Đăng nhập tài khoản</h3>
+                    <p>Đầu tiên, bạn hãy truy cập trang chính thức và mở phần đăng nhập để bắt đầu quá trình Nạp Tiền
+                        8XBET Trên Máy Tính an toàn. Nhập chính xác tên đăng nhập cùng mật khẩu để đảm bảo tài khoản
+                        không bị truy cập trái phép từ bên ngoài. Nếu chưa có tài khoản, bạn cần hoàn tất đăng ký đầy đủ
+                        thông tin để thực hiện các giao dịch nạp tiền sau này.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Bước 2</span>
+                    <h3>Truy cập mục Nạp Tiền 8XBET Trên Máy Tính</h3>
+                    <p>Sau khi đăng nhập, bạn chọn mục nạp tiền hoặc Deposit trên giao diện chính của nền tảng để bắt
+                        đầu. Giao diện sẽ hiển thị danh sách các phương thức thanh toán quốc tế mà hệ thống hỗ trợ đầy
+                        đủ cho hội viên. Việc lựa chọn mục nạp tiền giúp bạn dễ dàng quan sát các tùy chọn và chuẩn bị
+                        cho giao dịch tiếp theo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Bước 3</span>
+                    <h3>Chọn cách thức thanh toán thuận tiện</h3>
+                    <p>Nền tảng cung cấp nhiều phương thức Nạp Tiền 8XBET Trên Máy Tính quốc tế để bạn có thể lựa chọn
+                        theo thói quen và tiện lợi của mình. Hãy chọn phương thức nạp rút an toàn phù hợp để quá trình
+                        diễn ra nhanh chóng, chính xác và giảm thiểu rủi ro xảy ra lỗi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Bước 4</span>
+                    <h3>Nhập số tiền cần nạp</h3>
+                    <p>Bạn điền số tiền muốn nạp theo mức tối thiểu hoặc theo nhu cầu sử dụng thực tế của mình. Hãy kiểm
+                        tra kỹ con số đã nhập để tránh nhầm lẫn, giúp tiền được ghi có vào tài khoản ngay lập tức. Việc
+                        nhập đúng số tiền theo hướng dẫn giúp hệ thống xử lý giao dịch nhanh chóng, chính xác và an toàn
+                        tuyệt đối.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Bước 5</span>
+                    <h3>Xác nhận giao dịch</h3>
+                    <p>Trước khi hoàn tất, bạn cần kiểm tra lại toàn bộ thông tin, bao gồm phương thức thanh toán, số
+                        tiền và đơn vị tiền. Nhấn xác nhận để gửi giao dịch và yêu cầu hệ thống xử lý Nạp Tiền 8XBET
+                        Trên Máy Tính vào tài khoản của bạn ngay lập tức. Số tiền sẽ được cộng vào tài khoản trong vài
+                        phút, giúp bạn bắt đầu trải nghiệm các dịch vụ mà không gián đoạn.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block">
+                    <span class="kicker">Lưu Ý</span>
+                    <h2>Lưu ý quan trọng khi hội viên nạp tiền</h2>
+                    <p class="intro">Để quá trình Nạp Tiền 8XBET Trên Máy Tính diễn ra an toàn và chính xác, bạn nên chú
+                        ý một số lưu ý quan trọng. Những điểm sau sẽ giúp giao dịch được xử lý nhanh, hạn chế rủi ro và
+                        bảo vệ tài khoản hiệu quả.</p>
+                    <ul>
+                        <li>Kiểm tra số tiền và đơn vị: Đảm bảo nhập đúng để tránh sai sót không mong muốn.</li>
+                        <li>Chọn phương thức phù hợp: Mỗi phương thức có tốc độ xử lý và mức phí khác nhau.</li>
+                        <li>Ghi nhớ lịch sử giao dịch: Giúp bạn dễ dàng đối chiếu khi cần và quản lý tài khoản rõ ràng.
+                        </li>
+                        <li>Không chia sẻ thông tin tài khoản: Bao gồm mật khẩu và mã OTP để đảm bảo an toàn tuyệt đối.
+                        </li>
+                        <li>Tuân thủ hướng dẫn: Thực hiện đúng từng bước để giảm rủi ro và nhận đủ ưu đãi từ hệ thống.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block">
+                    <span class="kicker">FAQ</span>
+                    <h2>FAQ – Câu hỏi thường gặp khi giao dịch nạp tiền</h2>
+                    <p class="intro">Mục FAQ tổng hợp các câu hỏi thường gặp khi Nạp Tiền 8XBET Trên Máy Tính và giúp
+                        hội viên hiểu rõ quy trình hơn. Nhờ đó, bạn dễ dàng xử lý các tình huống phát sinh và đảm bảo
+                        giao dịch luôn diễn ra thuận lợi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Câu 1</span>
+                    <h3>Tiền sẽ vào tài khoản trong bao lâu?</h3>
+                    <p>Hầu hết các giao dịch Nạp Tiền 8XBET Trên Máy Tính được xử lý ngay lập tức mà bạn không phải chờ
+                        lâu. Một số phương thức quốc tế có thể mất từ 1–2 phút để tiền được ghi có đầy đủ vào tài khoản
+                        của hội viên. Việc này giúp bạn chủ động trong việc tham gia các dịch vụ và kiểm soát số dư hiệu
+                        quả hơn.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Câu 2</span>
+                    <h3>Tôi có thể nạp nhiều lần trong ngày không?</h3>
+                    <p>Bạn hoàn toàn có thể thực hiện nhiều lần nạp tiền trong cùng một ngày nếu muốn, không bị giới hạn
+                        số lần. Điều quan trọng là bạn cần tuân thủ các mức tối thiểu và tối đa do nền tảng quy định để
+                        giao dịch hợp lệ. Nhờ đó, bạn sẽ chủ động hơn trong việc quản lý tài khoản và theo dõi lịch sử
+                        giao dịch chi tiết.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Câu 3</span>
+                    <h3>Phí giao dịch có cao không?</h3>
+                    <p>Phí giao dịch phụ thuộc vào phương thức thanh toán mà bạn lựa chọn khi Nạp Tiền 8XBET Trên Máy
+                        Tính vào tài khoản. Trước khi xác nhận, hội viên nên kiểm tra kỹ các chi phí liên quan để đảm
+                        bảo số tiền nhận được chính xác. Việc này giúp bạn tránh bất ngờ về chi phí phát sinh và quản lý
+                        tài chính cá nhân một cách hợp lý.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="block feature">
+                    <span class="kicker">Câu 4</span>
+                    <h3>Nếu nạp tiền không thành công, tôi phải làm gì?</h3>
+                    <p>Trước tiên, bạn cần kiểm tra lại toàn bộ thông tin thanh toán, số tiền và đơn vị tiền đã nhập.
+                        Nếu vẫn gặp sự cố, liên hệ ngay với bộ phận hỗ trợ để được hướng dẫn và giải quyết kịp thời.
+                        Điều này giúp bạn nhận tiền đúng hạn, bảo vệ số dư và tiếp tục trải nghiệm các dịch vụ mà không
+                        gián đoạn.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="note">
+                    <span class="kicker">Kết Luận</span>
+                    <h2 style="margin-top:0">Kết luận</h2>
+                    <p>Nạp Tiền 8XBET Trên Máy Tính không phức tạp nếu hội viên thực hiện đúng quy trình. Bằng cách làm
+                        theo từng bước, kiểm tra thông tin kỹ lưỡng, và chọn phương thức phù hợp, bạn sẽ quản lý tài
+                        khoản hiệu quả, nhận ưu đãi đầy đủ và trải nghiệm trơn tru mọi hoạt động trên 8XBET. Hãy chú ý
+                        lưu ý và tham khảo FAQ để mỗi lần nạp đều an toàn, nhanh chóng và chính xác.</p>
+                        <p><a href="https://8xbetzl.com/">https://8xbetzl.com/</a></p>
+                        <p><a href="https://8xbetzl.com/blog/">https://8xbetzl.com/blog/</a></p>
+                        <p><a href="https://8xbetzl.com/soi-keo-man-city-dem-nay/">https://8xbetzl.com/soi-keo-man-city-dem-nay/</a></p>
+                        <p><a href="https://8xbetzl.com/man-city-vs-real-madrid/">https://8xbetzl.com/man-city-vs-real-madrid/</a></p>
+                        <p><a href="https://8xbetzl.com/tin-chuyen-nhuong-man-city/">https://8xbetzl.com/tin-chuyen-nhuong-man-city/</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">8XBET</div>
+    </footer>
+</body>
+
+</html>
